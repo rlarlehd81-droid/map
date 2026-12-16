@@ -355,7 +355,7 @@ var SHARE_BASE='https://map.eataroundkorea.com/';
    Paste the real Klook affiliate URLs between the quotes below
    (eSIM / airport transfer / tours & tickets). While a slot is
    empty it shows a "link coming soon" note instead of navigating. */
-var KLOOK_LINKS={esim:'',airport:'',tours:''};
+var KLOOK_LINKS={esim:'https://affiliate.klook.com/redirect?aid=148634&aff_adid=1668013&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F109354-south-korea-esim-high-speed-internet-qr-code-voucher%2F',airport:'https://affiliate.klook.com/redirect?aid=148634&aff_adid=1668014&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fairport-transfers%2Fcity%2F13-seoul-airport%2F',tours:'https://affiliate.klook.com/redirect?aid=148634&aff_adid=1668017&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fdestination%2Fc13-seoul%2F1-things-to-do%2F'};
 function mapButtons(google,transit,kakao,naver,disabled){
   var d=disabled?' disabled" aria-disabled="true':'';
   var h=function(url){return disabled?'':' href="'+url+'" target="_blank" rel="noopener"';};
