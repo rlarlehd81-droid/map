@@ -843,8 +843,14 @@ function renderKakaoSettings(){
  updateMapModeUI();
 }
 var KAKAO_STORE='kmlc.kakaoJsKey';
+/* Built-in Kakao JavaScript key for the live site (map.eataroundkorea.com).
+   Paste the key between the quotes below before uploading. Kakao JS keys are
+   restricted to registered domains in the Kakao developer console, so first
+   register https://map.eataroundkorea.com there. Leave empty = visitors are
+   asked to paste their own key (current behaviour). */
+var KAKAO_JS_KEY_BUILTIN='';
 function kakaoStoreGet(){
- try{return window.localStorage.getItem(KAKAO_STORE)||'';}
+ try{return window.localStorage.getItem(KAKAO_STORE)||KAKAO_JS_KEY_BUILTIN||'';}
  catch(e){kakaoStorageOk=false;return '';}
 }
 function kakaoStoreSet(v){
